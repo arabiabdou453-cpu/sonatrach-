@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml" lang="fr">
+<head>
+    <meta charset="utf-8" />
+    <link rel="stylesheet"
+          href="publication-web-resources/css/main.css" />
+    <script src="publication-web-resources/script/main.js"></script>
+</head>
+<body onload="showHideArrows()">
+    <iframe
+        id="contentIFrame"
+        class="contentIframeClass"
+        src="publication-web-resources/html/publication-MERGED-FINAL.xhtml"
+        onload="showHideArrows()">
+    </iframe>
+    <iframe
+        id="dummyIFrame"
+        class="dummyFrameClass">
+    </iframe>
+    <div class="prev" onclick="showPreviousPage()">
+        &#10094;
+    </div>
+    <div class="next" onclick="showNextPage()">
+        &#10095;
+    </div>
+</body>
+</html>
